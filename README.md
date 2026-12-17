@@ -1,16 +1,23 @@
-## Hi there 👋
+Welcome to the official Ascend project repository.
 
-<!--
-**AscendXRPL/AscendXRPL** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Ascend (ASN) is a community-driven token built on the XRP Ledger.
 
-Here are some ideas to get you started:
+Token Information
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+• Token Name: Ascend
+• Ticker: ASN
+• Blockchain: XRP Ledger
+• Maximum Supply: 8,000,000 ASN
+• Additional Minting: Disabled through issuer blackholing
+
+Official Social Media
+
+• X: https://x.com/AscendXRPL
+
+Transparency
+
+Ascend is committed to transparent token information and community participation.
+
+All token transactions can be independently viewed on the XRP Ledger
+
+
