@@ -3,3 +3,7 @@ issuer = "rsVM8WLYrejv4y6NPWUPJdDgXajrSzyBbC"
 currency = "ASN"
 name = "ASCEND"
 desc = "ASCEND with XRP. A transparent community built on the XRP Ledger."
+[[ACCOUNTS]]
+address = "rsVM8WLYrejv4y6NPWUPJdDgXajrSzyBbC"
+network = "main"
+desc = "ASCEND token issuer"
